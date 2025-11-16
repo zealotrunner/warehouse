@@ -1,0 +1,9 @@
+{
+    "list": [
+        {
+            "title": "Test Dir",
+            "file": "http://mini.sky.network/index.json",
+            "type": "dir"
+        }
+    ]
+}
